@@ -1,0 +1,250 @@
+.article-content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.article-introducao {
+  width: 100%;
+  max-width: 1153px;
+  min-height: 100px;
+  background: rgba(7, 42, 75, 1);
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: center;
+  gap: 71px;
+}
+
+.article-introducao::before {
+  content: '';
+  align-self: start;
+  height: 320px;
+  width: 100vw;
+  background: rgba(1, 10, 19, 1); 
+  z-index: -1;
+  position: absolute;
+  right: 0px;
+}
+
+.img-perfil {
+  display: flex;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  grid-column: 2;
+}
+
+.article-apresentacao {
+  background: rgba(14, 64, 109, 1);
+  width: 100%;
+  max-width: 680px;
+  min-height: 270px;
+  display: grid;
+  grid-template-columns: auto auto auto 1fr auto;
+  align-items: center;
+  margin: 70px 0px;
+}
+
+.comboio1 {
+  display: grid;
+}
+
+.name {
+  font-family: "Roboto Mono", monospace, serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-size: 1.25em;
+  font-style: italic;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  grid-column: 2;
+  margin-left: 13px;
+}
+
+.article-line-decoration {
+  width: 2px;
+  height: 240px;
+  background-color: white;
+  grid-column: 3;
+  margin-left: 8px;
+}
+
+.comboio2 {
+  grid-column: 4;
+  margin-left: 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.article-title {
+  font-weight: 500;
+}
+
+.article-text {
+  max-width: 450px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  line-height: 1.55em;
+}
+
+@media (max-width: 1153px) {
+  .article-title {
+    margin: 12px 20px 0px 0px;
+  }
+  .article-text {
+    max-width: fit-content;
+    margin: 0px 40px 12px 0px;
+  }
+}
+
+@media (max-width: 1118px) {
+  .article-apresentacao {
+    min-height: 240px;
+  }
+  .article-title {
+    font-size: 1.25em;
+  }
+  .article-text {
+    font-size: 0.95em;
+  }
+  .article-line-decoration {
+    height: 200px;
+  }
+}
+
+@media (max-width: 1063px) {
+  .poxa {
+    display: none;
+  }
+  .name {
+    font-size: 1.05em;
+  }
+}
+
+@media (max-width: 1104px) {
+  .article-apresentacao {
+    min-height: 240px;
+  }
+  .article-title {
+    font-size: 1.25em;
+  }
+  .article-text {
+    font-size: 0.95em;
+  }
+  .article-line-decoration {
+    height: 220px;
+  }
+}
+
+
+@media (max-width: 1104px) {
+  .article-apresentacao {
+    min-height: 240px;
+  }
+  .article-title {
+    font-size: 1.25em;
+  }
+  .article-text {
+    font-size: 0.95em;
+  }
+  .article-line-decoration {
+    height: 220px;
+  }
+}
+
+@media (max-width: 1063px) {
+  .article-title {
+    font-size: 1.2em;
+  }
+  .article-text {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 940px) {
+  .article-introducao {
+    grid-template-columns: auto;
+    justify-content: center;
+  }
+  .img-perfil {
+    display: none;
+  }
+  .article-title {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin: 0px 15px 0px 0px;
+  }
+  .article-title::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-image: url("../img/Ellipse 1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    right: 0px;
+  }
+  .article-text {
+    margin-right: 80px;
+  }
+}
+
+@media (max-width: 700px) {
+  .article-apresentacao {
+    max-width: 470px;
+  }
+  .article-title::after {
+    top: 0px;
+  }
+  .article-title {
+    font-size: 1em;
+  }
+  .article-text {
+    font-size: 0.8em ;
+  }
+  .article-title::after {
+    right: 0px;
+    top: 40px;
+ }
+}
+
+@media (max-width: 460px) {
+  .article-content{
+    height: 300px;
+  }
+  .article-introducao {
+    height: 350px;
+
+  }
+  .article-introducao::before {
+    display: none;
+  }
+  .article-apresentacao {
+    margin: 0px;
+    display: block;
+    flex-direction: column;
+  }
+  .comboio1 {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    margin-left: 32px;
+  }
+  .comboio2 {
+    grid-column: 1;
+  }
+  .article-line-decoration {
+    width: 240px;
+    height: 2px;
+    background-color: white;
+    grid-column: 1;
+    margin: 8px 0px 8px 0px;
+ }
+  .name {
+    writing-mode: horizontal-tb;
+    transform: unset;
+    margin: 8px 0px 0px 0px;
+    grid-column: 1;
+  }
+}

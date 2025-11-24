@@ -1,0 +1,33 @@
+.header-initial {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(3, 20, 38, 1);
+  padding: 14px 130px;
+}
+
+.logo {
+  width: 70px;
+}
+
+.flex-nav li a {
+  font-size: 1em;
+}
+
+.flex-nav {
+  display: flex;
+  gap : 48px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 700px) {
+  .flex-nav li a{
+    font-size: 0.9em;
+  }
+  .flex-nav {
+    gap : 24px;
+  }
+  .header-initial {
+    padding: 12px 50px;
+  }
+}

@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: 'Roboto Mono', monospace, sans-serif;
+  color: white;
+}
+
+a, li {
+  text-decoration: none;
+  color: black;
+  list-style: none;
+}
+
+a {
+  color: white;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+ul, li {
+  color: white;
+  list-style-type: none;
+  padding: 0;
+}
